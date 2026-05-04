@@ -7,6 +7,6 @@ wheels/
 *.egg-info
 *.db
 *.lock
-
+/data
 # Virtual environments
 .venv
